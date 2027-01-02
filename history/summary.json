@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1694,
-    "timeDay": 1718,
-    "timeWeek": 1684,
-    "timeMonth": 1715,
-    "timeYear": 1716,
+    "timeDay": 1868,
+    "timeWeek": 1665,
+    "timeMonth": 1702,
+    "timeYear": 1720,
     "dailyMinutesDown": {
       "2026-03-01": 16
     }
@@ -25,16 +25,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/nextcloud.theodupont.fr.ico",
     "slug": "nextcloud",
     "status": "up",
-    "uptime": "58.53%",
+    "uptime": "58.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "65.65%",
+    "uptimeYear": "65.91%",
     "time": 486,
-    "timeDay": 602,
-    "timeWeek": 775,
-    "timeMonth": 789,
-    "timeYear": 594,
+    "timeDay": 596,
+    "timeWeek": 730,
+    "timeMonth": 779,
+    "timeYear": 595,
     "dailyMinutesDown": {
       "2026-05-06": 375,
       "2026-05-05": 1440,
@@ -160,7 +160,6 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
       "2026-11-24": 517
     }
   },
@@ -170,15 +169,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/immich.theodupont.fr.ico",
     "slug": "immich",
     "status": "up",
-    "uptime": "58.57%",
+    "uptime": "58.63%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "65.65%",
-    "time": 275,
-    "timeDay": 351,
-    "timeWeek": 347,
-    "timeMonth": 363,
+    "uptimeYear": "65.91%",
+    "time": 274,
+    "timeDay": 216,
+    "timeWeek": 317,
+    "timeMonth": 354,
     "timeYear": 304,
     "dailyMinutesDown": {
       "2026-05-06": 375,
@@ -305,7 +304,6 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
       "2026-11-24": 517
     }
   }
